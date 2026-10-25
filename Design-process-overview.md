@@ -16,11 +16,27 @@ We ran two rounds of semi-structured interviews about going to gigs, with four t
 
 *The research half of our A2 poster: the context, our design opportunity and what the interviews told us.*
 
+![Affinity maps of two interviews](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Design/01-affinity-map.png)
+
+*Our affinity map board on Miro: the problem statement, the two themes we grouped findings into (social connection and navigation, with On The Beat where they overlap), and the affinity maps of two interviews. Participants' names are blacked out.*
+
+![Second-round interview analysis](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Design/03-experience-requirements.png)
+
+*The second-round interviews (n=4): quotes coded into themes, and the themes turned into three experience requirements.*
+
 ### From Crew Pact to On The Beat
 
 Our first direction, Crew Pact, let a group of friends agree a plan before the night that worked with no signal. A participant who tried it in early September told us a plan made before anyone has seen the venue would not survive the night, and that they would skip pre-show missions to save energy. Neither of our concepts helped with the fan they never spoke to, because both were about people who already knew each other. We turned to strangers, with a wearable and a companion app built around social games.
 
+![Our first concept, a shared pre-show planner](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Design/02-first-concept.png)
+
+*Our first concept from the proposal: a shared pre-show planner for a group of friends.*
+
 From a team Figma prototype with three activity cards we kept one idea: arming a card replaces app content with an instruction about the room, so the phone goes back in the pocket. We wrote a design brief for a dark, loud room, one hand and people who feel self-conscious, with a safety model of four promises: nobody sees where you are, no name and no photo until you both say yes, one tap makes you invisible, and if someone declines you never see each other again that night.
+
+![The Figma prototype for testing round 1](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Design/04-week8-figma-prototype.png)
+
+*The team's Figma prototype for testing round 1, with its three activity cards: SAY HI, FIRST SONG? and LET'S DANCE!*
 
 ![The four promises screen](https://github.com/cimi2232/DECO3500/raw/main/Prototype/docs/images/promises.png)
 
@@ -42,9 +58,9 @@ The design went through six revisions on 22 and 23 September, each checked scree
 
 The working build started on 24 September, with more than a thousand automated tests, alongside two rounds of user testing and an end-to-end test:
 
-- In testing round 1 (Week 8) participants tried a simple find-a-friend app with coloured wristbands. They found the activities fun for breaking the ice, but dancing straight away felt too sudden, activities felt individual rather than cooperative, and a wristband had to signal openness without labelling anyone as alone.
+- In testing round 1 (Week 8) participants tried a simple find-a-friend app with coloured wristbands. Dancing straight away felt too sudden and awkward, people needed clearer instructions and a smoother way into talking, a wristband had to signal openness without labelling anyone as alone, and small, portable rewards were preferred. The protocol and key findings are in [Documentation/Evaluation](https://github.com/cimi2232/DECO3500/tree/main/Documentation/Evaluation).
 - On 12 and 13 October we ran an end-to-end test with four users. It found fifteen problems, such as a blocked person's phone still showing the match, and all were fixed on 13 October.
-- Testing round 2 (Week 11) was a contextual inquiry at the Zara Larsson concert at Riverstage on 14 October, a pilot and then the concert itself, using the team's v3 flow. People asked for more interactive mini-games and clearer instructions, and some did not realise they could skip an activity. Unpairing from the wristband and a poster screen for the venue's wall were built the next day.
+- Testing round 2 (Week 11) was a contextual inquiry at the Zara Larsson concert at Riverstage on 14 October, a pilot and then the concert itself, using the team's v3 flow. People found it fun and helpful for breaking the ice, but some activities felt individual rather than cooperative, dancing could still feel awkward, people asked for more interactive mini-games, and some did not realise they could choose or skip an activity. Its interview guide is in the same folder. Unpairing from the wristband and a poster screen for the venue's wall were built the next day.
 - On 19 October we let a meeting grow to four people, as long as everyone already in it says yes to the newcomer, and removed every show and quiz fact we had made up for testing.
 
 ![The home screen and SAY HI armed](https://github.com/cimi2232/DECO3500/raw/main/Prototype/docs/images/home-and-say-hi.png)
