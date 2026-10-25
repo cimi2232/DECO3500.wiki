@@ -58,10 +58,22 @@ The design went through six revisions on 22 and 23 September, each checked scree
 
 The working build started on 24 September, with more than a thousand automated tests, alongside two rounds of user testing and an end-to-end test:
 
-- In testing round 1 (Week 8) participants tried a simple find-a-friend app with coloured wristbands. Dancing straight away felt too sudden and awkward, people needed clearer instructions and a smoother way into talking, a wristband had to signal openness without labelling anyone as alone, and small, portable rewards were preferred. The protocol and key findings are in [Documentation/Evaluation](https://github.com/cimi2232/DECO3500/tree/main/Documentation/Evaluation).
+- In testing round 1 (Week 8) participants tried a simple find-a-friend app with coloured wristbands. Dancing straight away felt too sudden and awkward, people needed clearer instructions and a smoother way into talking, a wristband had to signal openness without labelling anyone as alone, and small, portable rewards were preferred. The protocol and key findings are in [Documentation/Evaluation](https://github.com/cimi2232/DECO3500/tree/main/Documentation/Evaluation). So the flow became match, talk, then play: SAY HI and a conversation prompt first, then a choice of music activities. We looked at guessing a song from a short clip, taking turns on lyrics, recreating a short video trend and posing for a photo together, and at making the dance easier with simpler moves, a choice of difficulty and time to practise.
 - On 12 and 13 October we ran an end-to-end test with four users. It found fifteen problems, such as a blocked person's phone still showing the match, and all were fixed on 13 October.
-- Testing round 2 (Week 11) was a contextual inquiry at the Zara Larsson concert at Riverstage on 14 October, a pilot and then the concert itself, using the team's v3 flow. People found it fun and helpful for breaking the ice, but some activities felt individual rather than cooperative, dancing could still feel awkward, people asked for more interactive mini-games, and some did not realise they could choose or skip an activity. Its interview guide is in the same folder. Unpairing from the wristband and a poster screen for the venue's wall were built the next day.
+- Testing round 2 (Week 11) was a contextual inquiry at the Zara Larsson concert at Riverstage on 14 October, a pilot and then the concert itself, using the team's v3 flow. Fans tried it in pairs: SAY HI with the wristband's colour and a conversation prompt, then song guessing, dancing or artist trivia, then finishing and giving feedback. They found it fun, spontaneous and helpful for breaking the ice, and the fabric wearable comfortable. But some activities felt individual rather than cooperative, dancing could still feel awkward, people asked for more mini-games such as tic-tac-toe, and some did not realise they could choose or skip an activity. We took three things from it: shorter onboarding, clearer ways to choose, skip and switch activities, and more cooperative games. It also showed us that enjoying an activity together is not the same as making a connection. Its interview guide is in the same folder. Unpairing from the wristband and a poster screen for the venue's wall were built the next day.
 - On 19 October we let a meeting grow to four people, as long as everyone already in it says yes to the newcomer, and removed every show and quiz fact we had made up for testing.
+
+![Matching coloured wristbands in testing round 1](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Evaluation/round1-wristbands.jpg)
+
+*Testing round 1: matching coloured wristbands. Photos from testing are cropped or blurred so no one can be recognised.*
+
+![Trying the dance challenge in testing round 1](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Evaluation/round1-dance.jpg)
+
+*Testing round 1: trying the dance challenge.*
+
+![A fan wearing the wristband in testing round 2](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Evaluation/round2-wristband.jpg)
+
+*Testing round 2 at Riverstage: a fan in the queue wearing the wristband.*
 
 ![The home screen and SAY HI armed](https://github.com/cimi2232/DECO3500/raw/main/Prototype/docs/images/home-and-say-hi.png)
 
@@ -89,7 +101,7 @@ Buruk et al. (2019) set out a design framework for playful wearables, including 
 
 ## Who did what
 
-- **Cimi:** planned testing round 2 at the Zara Larsson concert and wrote its interview questions with Dawn, and filled in our Digital Ethics Canvas with Dawn.
+- **Cimi:** planned testing round 2 at the Zara Larsson concert and wrote its interview questions with Dawn, wrote up what both testing rounds found, and filled in our Digital Ethics Canvas with Dawn.
 - **Dawn:** analysed the first-round interviews and built the affinity map, researched the theory above, developed the concept and the early app UI, built the app for testing round 1, worked on testing round 2 and the ethics canvas with Cimi, and prepared the trade show.
 - **Junaid:** analysed the second-round interviews into codes and themes.
 - **Marvin:** led problem framing, stakeholder mapping, the How Might We questions, competitor analysis, the scoping canvas and solution sketches, contributed with the v3 app prototype, user testing and analysis, and helped design the project pitches.
