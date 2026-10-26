@@ -103,7 +103,9 @@ Buruk et al. (2019) set out a design framework for playful wearables, including 
 
 - **Cimi:** planned testing round 2 at the Zara Larsson concert and wrote its interview questions with Dawn, wrote up what both testing rounds found, and filled in our Digital Ethics Canvas with Dawn.
 - **Dawn:** analysed the first-round interviews and built the affinity map, researched the theory above, developed the concept and the early app UI, built the app for testing round 1, worked on testing round 2 and the ethics canvas with Cimi, and prepared the trade show.
-- **Junaid:** analysed the second-round interviews into codes and themes.
+- **Junaid:** conducted interviews and the thematic analysis of the second-round interviews,
+identifying key social and privacy needs, contributed to concept discussions, presented the
+domain section, and helped write the poster's context and research insights.
 - **Marvin:** led problem framing, stakeholder mapping, the How Might We questions, competitor analysis, the scoping canvas and solution sketches, contributed with the v3 app prototype, user testing and analysis, and helped design the project pitches.
 - **Lewis (Ziming):** built the working prototype, the relay server and the wristband firmware, and wrote the automated tests.
 
