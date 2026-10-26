@@ -4,7 +4,7 @@
 
 ## Summary
 
-Our domain is live music, and in particular the wait between arriving at a venue and the main act. People told us they would like to talk to the fans around them but almost never do, because they cannot tell who is open to it and starting is awkward on your own. One participant sat beside a fan of the same artist for a whole show, meaning to say something, and lost them in the dark at the end. Our design opportunity was: how might we help solo concert-goers start low-pressure, voluntary connections through short, artist-themed activities before the show? On The Beat is a phone app for one night at one venue, with an optional wristband, where you arm a card such as SAY HI or FIRST SONG?, and only when two people both say yes does either of them learn the other's first name and a quiet spot to meet.
+Our domain is live music, especially the wait between arriving at a venue and the main act. People told us they would like to talk to the fans around them but almost never do, because they cannot tell who is open to it and starting alone is awkward. One participant sat beside a fan of the same artist for a whole show, meaning to say something, and lost them in the dark at the end. Our design opportunity: how might we help solo concert-goers start low-pressure, voluntary connections through short, artist-themed activities before the show? On The Beat is a phone app for one night at one venue, with an optional wristband. You arm a card such as SAY HI, and only when two people both say yes do they learn each other's first name and a quiet spot to meet.
 
 ## Process
 
@@ -36,7 +36,7 @@ Our first direction, Crew Pact, let a group of friends agree a plan before the n
 
 *Crew Pact, the working prototype a participant tried in early September: joining a crew, with what joining lets the others see, and the pact board, where friends fit what they want to do between doors and the support act. The show and the crew are sample data.*
 
-From a team Figma prototype with three activity cards we kept one idea: arming a card replaces app content with an instruction about the room, so the phone goes back in the pocket. We wrote a design brief for a dark, loud room, one hand and people who feel self-conscious, with a safety model of four promises: nobody sees where you are, no name and no photo until you both say yes, one tap makes you invisible, and if someone declines you never see each other again that night.
+From the team's Figma prototype with three activity cards we kept one idea: arming a card replaces the app with an instruction about the room, so the phone goes back in the pocket. Our design brief planned for a dark, loud room, one hand and self-conscious people, with four promises: nobody sees where you are, no name or photo until you both say yes, one tap makes you invisible, and if someone declines you never see each other again that night.
 
 ![The Figma prototype for testing round 1](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Design/04-week8-figma-prototype.png)
 
@@ -44,7 +44,7 @@ From a team Figma prototype with three activity cards we kept one idea: arming a
 
 ### Design revisions
 
-The design went through six revisions on 22 and 23 September, each checked screen by screen against the brief. Most problems were places where the design said one thing and did another, such as a match screen showing a song the person had never picked. Revision 6 added a real wristband (an M5StickC Plus), since the SAY HI card already told people to look for blue wristbands, but a phone without one stays a complete way to use the app.
+Six design revisions on 22 and 23 September checked every screen against the brief, mostly fixing places where the design said one thing and did another. Revision 6 added a real wristband (an M5StickC Plus), because SAY HI already told people to look for blue wristbands, while a phone alone stays a complete way to use the app.
 
 ![A wristband showing MEET 45](https://github.com/cimi2232/DECO3500/raw/main/Prototype/docs/images/wristband-meet.png)
 
@@ -56,12 +56,15 @@ The design went through six revisions on 22 and 23 September, each checked scree
 
 ### Building and testing
 
-The working build started on 24 September, with more than a thousand automated tests, alongside two rounds of user testing and an end-to-end test:
+The working build started on 24 September, with more than a thousand automated tests, alongside two rounds of user testing and an end-to-end test.
 
-- In testing round 1 (Week 8) participants tried a simple find-a-friend app with coloured wristbands. Dancing straight away felt too sudden and awkward, people needed clearer instructions and a smoother way into talking, a wristband had to signal openness without labelling anyone as alone, and small, portable rewards were preferred. The protocol and key findings are in [Documentation/Evaluation](https://github.com/cimi2232/DECO3500/tree/main/Documentation/Evaluation). So the flow became match, talk, then play: SAY HI and a conversation prompt first, then a choice of music activities. We looked at guessing a song from a short clip, taking turns on lyrics, recreating a short video trend and posing for a photo together, and at making the dance easier with simpler moves, a choice of difficulty and time to practise.
-- On 12 and 13 October we ran an end-to-end test with four users. It found fifteen problems, such as a blocked person's phone still showing the match, and all were fixed on 13 October.
-- Testing round 2 (Week 11) was a contextual inquiry at the Zara Larsson concert at Riverstage on 14 October, a pilot and then the concert itself, using the team's v3 flow. Fans tried it in pairs: SAY HI with the wristband's colour and a conversation prompt, then song guessing, dancing or artist trivia, then finishing and giving feedback. They found it fun, spontaneous and helpful for breaking the ice, and the fabric wearable comfortable. But some activities felt individual rather than cooperative, dancing could still feel awkward, people asked for more mini-games such as tic-tac-toe, and some did not realise they could choose or skip an activity. We took three things from it: shorter onboarding, clearer ways to choose, skip and switch activities, and more cooperative games. It also showed us that enjoying an activity together is not the same as making a connection. Its interview guide is in the same folder. Unpairing from the wristband and a poster screen for the venue's wall were built the next day.
-- On 19 October we let a meeting grow to four people, as long as everyone already in it says yes to the newcomer, and removed every show and quiz fact we had made up for testing.
+**Testing round 1 (Week 8):** participants tried a simple find-a-friend app with coloured wristbands. Dancing straight away felt sudden and awkward, people wanted clearer instructions and an easier way into talking, and a wristband had to signal openness without labelling anyone as alone. So the flow became match, talk, then play: SAY HI and a conversation prompt first, then a choice of music activities, and we looked at ways to make the dance easier. The protocol and findings are in [Documentation/Evaluation](https://github.com/cimi2232/DECO3500/tree/main/Documentation/Evaluation).
+
+**End-to-end test (12 and 13 October):** four users found fifteen problems, such as a blocked person's phone still showing the match, all fixed on 13 October.
+
+**Testing round 2 (Week 11):** a contextual inquiry with fans in pairs at the Zara Larsson concert at Riverstage on 14 October, using the team's v3 flow. They found it fun and good for breaking the ice, and the fabric wearable comfortable, but some activities felt individual rather than cooperative, dancing could still feel awkward, and some did not realise they could choose or skip an activity. We took away shorter onboarding, clearer ways to choose and skip, and more cooperative games, and learned that enjoying an activity together is not the same as making a connection.
+
+**19 October:** a meeting can now grow to four people if everyone in it agrees, and every show and quiz fact made up for testing was removed.
 
 ![Matching coloured wristbands in testing round 1](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Evaluation/round1-wristbands.jpg)
 
@@ -81,7 +84,7 @@ The working build started on 24 September, with more than a thousand automated t
 
 ### What the exhibition changed
 
-At the Week 12 trade show we wrote down six pieces of feedback and fixed two the next day. A blinking number was a weak clue in a loud room, so people in a meeting can now send short notes such as "I'm by the stage", and HOLD IT UP shows the number full screen above a crowd. There were too many steps before anything happened, so the first name moved onto the promises page, returning visitors skip the start screen, and the wristband practice has a clear SKIP PRACTICE button.
+At the Week 12 trade show we noted six pieces of feedback and fixed two the next day. A blinking number was a weak clue in a loud room, so people in a meeting can now send short notes such as "I'm by the stage" and hold the number up full screen. There were too many steps before anything happened, so the name step moved onto the promises page, and the start screen and the wristband practice can now be skipped.
 
 ![Notes between the people in a meeting](https://github.com/cimi2232/DECO3500/raw/main/Prototype/docs/images/meeting-notes.png)
 
@@ -93,11 +96,11 @@ One server holds about a hundred active people at a venue. The wristband's "who 
 
 ### Relevant theory
 
-Olsson et al. (2020) review technologies that support social interaction between people in the same place, and group their purposes as encouraging interaction, increasing awareness of others, breaking the ice, revealing common ground and engaging people in collective activity. They were the social objectives for both rounds of testing. After round 2 we focused on collective activity, which is why the cards became things people do together.
+Olsson et al. (2020) group the purposes of technologies for social interaction in the same place as encouraging interaction, increasing awareness of others, breaking the ice, revealing common ground and engaging people in collective activity. These were our social objectives in both testing rounds; after round 2 we focused on collective activity, so the cards became things people do together.
 
-Schmidt (2002) argues that awareness in cooperative work is something people actively do, by monitoring each other and making their own activity visible, and not a state that a system hands them. So the app helps people show that they are open to talking, through a coloured card and wristband, and leaves the noticing to them.
+Schmidt (2002) argues that awareness is something people actively do, by monitoring each other and making their own activity visible. So the app helps people show that they are open to talking, through a coloured card and wristband, and leaves the noticing to them.
 
-Buruk et al. (2019) set out a design framework for playful wearables, including wearables that show something about the wearer to the people nearby and so give them a reason to talk. It shaped our move to a wristband that carries the signal while the phone stays in the pocket.
+Buruk et al. (2019) describe playful wearables that show something about the wearer to the people nearby and so give them a reason to talk. That shaped our wristband, which carries the signal while the phone stays in the pocket.
 
 ## Who did what
 
