@@ -32,15 +32,15 @@ Our first direction, Crew Pact, let a group of friends agree a plan before the n
 
 *Our first concept from the proposal: a shared pre-show planner for a group of friends.*
 
+![Two screens of the Crew Pact prototype](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Design/06-crew-pact-prototype.png)
+
+*Crew Pact, the working prototype a participant tried in early September: joining a crew, with what joining lets the others see, and the pact board, where friends fit what they want to do between doors and the support act. The show and the crew are sample data.*
+
 From a team Figma prototype with three activity cards we kept one idea: arming a card replaces app content with an instruction about the room, so the phone goes back in the pocket. We wrote a design brief for a dark, loud room, one hand and people who feel self-conscious, with a safety model of four promises: nobody sees where you are, no name and no photo until you both say yes, one tap makes you invisible, and if someone declines you never see each other again that night.
 
 ![The Figma prototype for testing round 1](https://github.com/cimi2232/DECO3500/raw/main/Documentation/Design/04-week8-figma-prototype.png)
 
 *The team's Figma prototype for testing round 1, with its three activity cards: SAY HI, FIRST SONG? and LET'S DANCE!*
-
-![The four promises screen](https://github.com/cimi2232/DECO3500/raw/main/Prototype/docs/images/promises.png)
-
-*The four promises, the first screen anyone sees.*
 
 ### Design revisions
 
@@ -101,13 +101,13 @@ Buruk et al. (2019) set out a design framework for playful wearables, including 
 
 ## Who did what
 
-- **Cimi:** planned testing round 2 at the Zara Larsson concert and wrote its interview questions with Dawn, wrote up what both testing rounds found, and filled in our Digital Ethics Canvas with Dawn.
-- **Dawn:** analysed the first-round interviews and built the affinity map, researched the theory above, developed the concept and the early app UI, built the app for testing round 1, worked on testing round 2 and the ethics canvas with Cimi, and prepared the trade show.
+- **Cimi:** took part in the early discussions about the concept and its direction, created the low-fi prototype with Junaid, worked on the poster with Junaid and Dawn, planned testing round 2 at the Zara Larsson concert and wrote its interview questions with Dawn, wrote up what both testing rounds found, and filled in our Digital Ethics Canvas with Dawn.
+- **Dawn:** analysed the first-round interviews and built the affinity map, researched the theory above, developed the concept and the early app UI, built the app for testing round 1, worked on testing round 2 and the ethics canvas with Cimi, worked on the poster with Cimi and Junaid, and prepared the trade show.
 - **Junaid:** conducted interviews and the thematic analysis of the second-round interviews,
 identifying key social and privacy needs, contributed to concept discussions, presented the
 domain section, and helped write the poster's context and research insights.
 - **Marvin:** led problem framing, stakeholder mapping, the How Might We questions, competitor analysis, the scoping canvas and solution sketches, contributed with the v3 app prototype, user testing and analysis, and helped design the project pitches.
-- **Lewis (Ziming):** built the working prototype, the relay server and the wristband firmware, and wrote the automated tests.
+- **Lewis (Ziming):** interviewed three participants, built Crew Pact and tested it with a participant, built the working prototype from the team's Figma design (the phone app, the relay server and the wristband firmware, with more than a thousand automated tests), chose and listed the wristband hardware, proposed four more activity cards, ran the four-user end-to-end test and fixed what it and the trade show feedback found, made the trailer, supplied the poster's final screenshots, and wrote up the repository README and these wiki pages.
 
 Each of us interviewed at least one participant.
 
